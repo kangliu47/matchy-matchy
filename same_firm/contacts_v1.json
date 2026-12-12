@@ -1,0 +1,258 @@
+{
+  "version": "matchy-contacts-v1",
+  "practice": {
+    "left": {
+      "first_name": "Tavi",
+      "last_name": "Morrowmere",
+      "employer": "Velvet Comet Atelier",
+      "occupation": "Pattern archivist",
+      "location": "Northern region",
+      "profile": "people.example/tavi-7",
+      "source": "directory.example"
+    },
+    "right": {
+      "first_name": " tavi ",
+      "last_name": "Morrowmere",
+      "employer": "Velvet Comet Atelier",
+      "occupation": "Pattern archivist",
+      "location": "Northern region",
+      "profile": "people.example/tavi-7",
+      "source": "profiles.example"
+    },
+    "evidence": [
+      "Both fictional listings reference the same individual profile. Shared names alone are not proof of identity."
+    ]
+  },
+  "pairs": {
+    "contact-v1-01": {
+      "left": {
+        "first_name": "Neri",
+        "last_name": "Cloudmere",
+        "employer": "Copper Petal Guild",
+        "occupation": "Map designer",
+        "location": "Western region",
+        "profile": "people.example/neri-4",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Neri",
+        "last_name": "Cloudmere",
+        "employer": "Copper Petal Guild",
+        "occupation": "Map designer",
+        "location": "Western region",
+        "profile": "people.example/neri-4",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "Both listings cite the same individual profile, captured in November 2026."
+      ]
+    },
+    "contact-v1-02": {
+      "left": {
+        "first_name": "Lumi",
+        "last_name": "Fenwisp",
+        "employer": "Velvet Comet Atelier",
+        "occupation": "Pattern archivist",
+        "location": "Northern region",
+        "profile": "people.example/lumi-2",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Lumi",
+        "last_name": "Fenwisp",
+        "employer": "Amber Kite Workshop",
+        "occupation": "Stage modeler",
+        "location": "Southern region",
+        "profile": "people.example/lumi-9",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "The fictional conference roster lists these as two separate attendees with separate profiles in the same session."
+      ]
+    },
+    "contact-v1-03": {
+      "left": {
+        "first_name": "Pip",
+        "last_name": "Starquill",
+        "employer": "Moss Lantern Studio",
+        "occupation": "Puzzle editor",
+        "location": "Eastern region",
+        "profile": "people.example/pippa-3",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Pippa",
+        "last_name": "Starquill",
+        "employer": "Moss Lantern Studio",
+        "occupation": "Puzzle editor",
+        "location": "Eastern region",
+        "profile": "people.example/pippa-3",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "The individual profile explicitly lists Pip as a nickname for Pippa."
+      ]
+    },
+    "contact-v1-04": {
+      "left": {
+        "first_name": "Sora",
+        "last_name": "Mistwhorl",
+        "employer": "Quartz Acorn Lab",
+        "occupation": "Color librarian",
+        "location": "Western region",
+        "profile": "people.example/sora-6",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Sora",
+        "last_name": "Dawnwhorl",
+        "employer": "Quartz Acorn Lab",
+        "occupation": "Color librarian",
+        "location": "Western region",
+        "profile": "people.example/sora-6",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "The profile history says Sora changed their surname from Mistwhorl to Dawnwhorl in 2025."
+      ]
+    },
+    "contact-v1-05": {
+      "left": {
+        "first_name": "Méli",
+        "last_name": "Fernquill",
+        "employer": "Paper Orbit House",
+        "occupation": "Story cartographer",
+        "location": "Central region",
+        "profile": "people.example/meli-5",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": " MÉLI ",
+        "last_name": " fernquill ",
+        "employer": "Paper  Orbit House",
+        "occupation": "Story cartographer",
+        "location": "Central region",
+        "profile": "people.example/meli-5",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "Both sources cite the same individual profile. Capitalization, spacing and Unicode encoding differ."
+      ]
+    },
+    "contact-v1-06": {
+      "left": {
+        "first_name": "Veyo",
+        "last_name": "Moonthimble",
+        "employer": "Silver Sprout Works",
+        "occupation": "Exhibit planner",
+        "location": "",
+        "profile": "",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Veyo",
+        "last_name": "Moonthimble",
+        "employer": "",
+        "occupation": "",
+        "location": "",
+        "profile": "",
+        "source": "archive.example"
+      },
+      "evidence": [
+        "The archive includes only a name. No profile reference or history is available."
+      ]
+    },
+    "contact-v1-07": {
+      "left": {
+        "first_name": "Runi",
+        "last_name": "Pebblewake",
+        "employer": "Indigo Nest Bureau",
+        "occupation": "Set designer",
+        "location": "Northern region",
+        "profile": "people.example/runi-1",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Runa",
+        "last_name": "Pebblewake",
+        "employer": "Indigo Nest Bureau",
+        "occupation": "Set designer",
+        "location": "Northern region",
+        "profile": "people.example/runa-8",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "The staff roster explicitly lists both people at the same time. Shared employer and similar names do not establish identity."
+      ]
+    },
+    "contact-v1-08": {
+      "left": {
+        "first_name": "Zavi",
+        "last_name": "Thistledrift",
+        "employer": "Porcelain Moon Guild",
+        "occupation": "Sound curator",
+        "location": "Southern region",
+        "profile": "people.example/zavi-2",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Zavi",
+        "last_name": "Thistledrift",
+        "employer": "Cobalt Fern Studio",
+        "occupation": "Sound curator",
+        "location": "Southern region",
+        "profile": "people.example/zavi-2",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "The same individual profile records a move from Porcelain Moon Guild to Cobalt Fern Studio in 2026."
+      ]
+    },
+    "contact-v1-09": {
+      "left": {
+        "first_name": "Omi",
+        "last_name": "Wispbrook",
+        "employer": "Marble Finch House",
+        "occupation": "Prop maker",
+        "location": "",
+        "profile": "",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "",
+        "last_name": "",
+        "employer": "",
+        "occupation": "",
+        "location": "",
+        "profile": "",
+        "source": "archive.example"
+      },
+      "evidence": [
+        "Record B is a missing profile: the source returned an empty record in this fictional fixture. No identity conclusion is supported."
+      ]
+    },
+    "contact-v1-10": {
+      "left": {
+        "first_name": "Kivo",
+        "last_name": "Rainspindle",
+        "employer": "Satin Asteroid Lab",
+        "occupation": "Light sculptor",
+        "location": "Eastern region",
+        "profile": "people.example/kivo-4",
+        "source": "directory.example"
+      },
+      "right": {
+        "first_name": "Kivvo",
+        "last_name": "Rainspindle",
+        "employer": "Satin Asteroid Lab",
+        "occupation": "Light sculptor",
+        "location": "Eastern region",
+        "profile": "people.example/kivo-4",
+        "source": "profiles.example"
+      },
+      "evidence": [
+        "The source correction log explicitly says Kivvo was a spelling error for Kivo; the individual profile reference is unchanged."
+      ]
+    }
+  }
+}

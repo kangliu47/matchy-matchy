@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import ts from 'typescript';
+const source = readFileSync(new URL('../src/matching.ts', import.meta.url), 'utf8');
+const output = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext } }).outputText;
+const { fieldsAgree } = await import(`data:text/javascript;base64,${Buffer.from(output).toString('base64')}`);
+for (const [a,b] of [[' TAVI ', 'tavi'], ['Méli','ME\u0301LI'], ['Paper  Orbit House','paper\tOrbit House'], ['ＡＢ','ab']]) assert.equal(fieldsAgree(a,b),true);
+for (const [a,b] of [['',''], [' ','\t'], ['Tavi',''], ['Pip','Pippa'], ['Meli','Méli'], ['Kivo','Kivvo']]) assert.equal(fieldsAgree(a,b),false);
+const { pairs } = JSON.parse(readFileSync(new URL('../../same_firm/contacts_v1.json',import.meta.url),'utf8'));
+const collision = pairs['contact-v1-02'];
+assert.equal(fieldsAgree(collision.left.first_name,collision.right.first_name),true);
+assert.equal(fieldsAgree(collision.left.last_name,collision.right.last_name),true);
+assert.equal(fieldsAgree(collision.left.profile,collision.right.profile),false);
+const main = readFileSync(new URL('../src/main.tsx',import.meta.url),'utf8');
+for (const text of ['Highlight matching fields','Equal text','not proof of identity','Not provided','Begin ten comparisons','session.same','session.separate']) assert.ok(main.includes(text));
+console.log('Matching assertions passed: normalization, missing text, non-fuzzy comparisons, collision and accessible cues.');

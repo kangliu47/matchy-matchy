@@ -1,0 +1,31 @@
+{
+  "version": "fictional-v1",
+  "anchors": {
+    "p-7c12": "same",
+    "p-a834": "same",
+    "p-910b": "same",
+    "p-f237": "same",
+    "p-4de1": "separate",
+    "p-b608": "separate",
+    "p-26ef": "separate",
+    "p-d459": "separate"
+  },
+  "steward_queue": {
+    "p-e731": "Missing authoritative identity evidence",
+    "p-086a": "High-risk acquisition: legal continuity unresolved",
+    "p-5bd2": "Conflicting provenance: copied identifier possible",
+    "p-c94f": "High-risk fund/class legal structure unresolved",
+    "p-8a63": "Rebrand or business transfer: continuity unresolved",
+    "p-3f19": "Common-name identity evidence incomplete",
+    "p-91d6": "Fund versus manager legal names unresolved",
+    "p-62ca": "Parent versus division or subsidiary unresolved",
+    "p-4ab7": "Branch legal personality unresolved",
+    "p-e108": "High-risk succession: continuity unresolved",
+    "p-29c5": "High-risk feeder fund structure unresolved",
+    "p-0d82": "Unverified copied identifier",
+    "p-7f41": "Trading name legal registrant unresolved",
+    "p-b92e": "High-risk legal conversion unresolved",
+    "p-c135": "High-risk restructuring unresolved",
+    "p-568d": "High-risk series legal personality unresolved"
+  }
+}
