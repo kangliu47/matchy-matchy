@@ -1,8 +1,10 @@
-# Matchy Matchy · Public v0.1
+# Matchy Matchy
 
-Small games. Careful human judgment.
+**Matchy Matchy** is a self-funded R&D demo. **Decision Lab** is the reusable capability it explores. Give several reviewers the same evidence, compare their proposals, and show a steward where judgment is still needed. Start with two fictional contacts and one question: are they the same person?
 
-Kang’s idea: crowdsource human judgment through short games to help with data quality and master data management. Compare two records, consider the evidence, and propose **same**, **different**, or **uncertain**. Human proposals never auto-merge records.
+[Play Decision Lab](https://kangliu47.github.io/matchy-matchy/decision-lab/) · [90-second experiment](docs/experiment.md) · [Model and evaluation](docs/model.md)
+
+For a local preview run `python3 -m http.server 8000 --directory docs` and open `http://localhost:8000/decision-lab/`. Run the deterministic checks with `node --test tests/decision-lab.mjs`.
 
 ## Try the public walkthrough
 
