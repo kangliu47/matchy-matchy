@@ -4,6 +4,8 @@ Small games. Careful human judgment.
 
 Kang’s idea: crowdsource human judgment through short games to help with data quality and master data management. Compare two records, consider the evidence, and propose **same**, **different**, or **uncertain**. Human proposals never auto-merge records.
 
+Building a private version? Start with the [work-agent handoff](docs/work-agent-handoff.md) for a copy-ready prompt and acceptance tests.
+
 ## Try the public walkthrough
 
 [Play the public walkthrough](https://kangliu47.github.io/matchy-matchy/).
