@@ -6,6 +6,8 @@
 
 For a local preview run `python3 -m http.server 8000 --directory docs` and open `http://localhost:8000/decision-lab/`. Run the deterministic checks with `node --test tests/decision-lab.mjs`.
 
+Building a private version? Start with the [work-agent handoff](docs/work-agent-handoff.md) for a copy-ready prompt and acceptance tests.
+
 ## Try the public walkthrough
 
 [Play the public walkthrough](https://kangliu47.github.io/matchy-matchy/).
